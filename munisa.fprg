@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="munisa"/>
+        <attribute name="authors" value="Lenovo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 02:45:22 "/>
+        <attribute name="created" value="TGVub3ZvO1dJTi1CQ01RNFJWS0VEMjsyMDI2LTEyLTE4OyIwMjozNjoyMSAiOzI4NzQ="/>
+        <attribute name="edited" value="TGVub3ZvO1dJTi1CQ01RNFJWS0VEMjsyMDI2LTEyLTE4OyIwMjo0NToyMiAiOzE7Mjk4Mw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <output expression="&quot;son kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <if expression="a%2==0">
+                <then>
+                    <output expression="&quot;juft&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;toq&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
